@@ -1,0 +1,45 @@
+﻿@*
+    [PORT-TODO: This _Host.cshtml file is no longer needed in .NET 8+/10 Blazor.
+    The host page functionality has been moved to App.razor which serves as the
+    root component with MapRazorComponents<App>().AddInteractiveServerRenderMode()
+    in Program.cs. This file can be safely deleted once Program.cs is updated to
+    use the new hosting pattern:
+
+        app.MapRazorComponents<App>().AddInteractiveServerRenderMode();
+
+    instead of:
+
+        endpoints.MapBlazorHub();
+        endpoints.MapFallbackToPage("/_Host");
+    ]
+*@
+@page "/"
+@namespace BlazorApp.Pages
+@using Microsoft.AspNetCore.Components.Web
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BlazorApp</title>
+    <base href="~/" />
+    <link rel="stylesheet" href="css/bootstrap/bootstrap.min.css" />
+    <link href="css/site.css" rel="stylesheet" />
+    <component type="typeof(Microsoft.AspNetCore.Components.Web.HeadOutlet)" render-mode="ServerPrerendered" />
+</head>
+<body>
+    <component type="typeof(App)" render-mode="ServerPrerendered" />
+
+    <div id="blazor-error-ui">
+        An unhandled error has occurred.
+        <a href="" class="reload">Reload</a>
+        <a class="dismiss">🗙</a>
+    </div>
+
+    <script src="_framework/blazor.server.js"></script>
+</body>
+</html>

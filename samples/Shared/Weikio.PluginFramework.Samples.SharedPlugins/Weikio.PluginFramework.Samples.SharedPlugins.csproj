@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Weikio.PluginFramework.Samples.SharedPlugins</AssemblyName>
+    <Description>Plugin Framework shared sample plugins</Description>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <IsPackable>true</IsPackable>
+    <PackageDescription>Plugin Framework shared sample plugins</PackageDescription>
+    <PackageId>Weikio.PluginFramework.Samples.SharedPlugins</PackageId>
+    <PackageTags>plugins;addons;plugin framework;samples</PackageTags>
+    <Product>Weikio.PluginFramework.Samples.SharedPlugins</Product>
+    <TargetFramework>net10.0</TargetFramework>
+    <Title>Plugin Framework shared sample plugins</Title>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Weikio.PluginFramework.Samples.Shared\Weikio.PluginFramework.Samples.Shared.csproj" />
+  </ItemGroup>
+</Project>
