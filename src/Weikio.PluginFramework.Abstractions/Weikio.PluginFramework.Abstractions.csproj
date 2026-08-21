@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Weikio.PluginFramework.Abstractions</AssemblyName>
+    <Description>Abstractions for Plugin Framework.</Description>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <IsPackable>true</IsPackable>
+    <PackageDescription>Abstractions for Plugin Framework.</PackageDescription>
+    <PackageIcon>logo_transparent_color_256.png</PackageIcon>
+    <PackageId>Weikio.PluginFramework.Abstractions</PackageId>
+    <PackageTags>plugins;addons;extensions;plugin framework</PackageTags>
+    <Product>Weikio.PluginFramework.Abstractions</Product>
+    <TargetFramework>net10.0</TargetFramework>
+    <Title>Plugin Framework Abstractions</Title>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../../docs/logo_transparent_color_256.png" Pack="true" Visible="false" PackagePath="" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="MinVer" Version="5.0.0" PrivateAssets="all" />
+  </ItemGroup>
+</Project>
